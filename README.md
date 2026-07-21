@@ -18,6 +18,8 @@ plans.csv contiene el catálogo de planes con precios, minutos y GB incluidos, y
 
 Entra al archivo .ipynb dentro de este repositorio y haz clic en el botón "Open in Colab".
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JuanDiaz-DataAnalyst/S7-Project-ConnectaTel/blob/main/S7%20Version-Estudiante-Project-ConnectaTel.ipynb)
+
 ## Cómo reproducir el análisis
 
 Abre S7 Version-Estudiante-Project-ConnectaTel.ipynb y ejecuta las celdas en orden: carga de datos, exploración inicial, limpieza y estandarización, cálculo de estadísticas descriptivas, visualización de distribuciones y outliers, segmentación de clientes y conclusiones. Si el notebook no incluye los datasets de forma automática, descarga plans.csv, users_latam.csv y usage.csv y cárgalos en el mismo entorno antes de ejecutar.
