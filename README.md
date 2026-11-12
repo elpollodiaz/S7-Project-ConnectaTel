@@ -1,6 +1,16 @@
-# S7-Project-ConnectaTel
+# ConnectaTel Customer Behavior Analysis | Python
 
-Repositorio del Proyecto 6 del programa de Analista de Datos (TripleTen). Este proyecto simula el trabajo de un analista de datos en ConnectaTel, una empresa de telecomunicaciones con operaciones en México y Colombia, cuyo equipo debe entender cómo los clientes usan realmente los servicios móviles (llamadas y mensajes).
+**English summary.** Analysis of how telecom customers in Mexico and Colombia use calls and messages. I integrated and cleaned three datasets (plans, customers and usage), resolved sentinel values, invalid dates and missing records, built per-customer usage statistics for 2024, detected outliers and segmented customers by age group and usage level. A 7% high-usage segment stood out as the main upsell opportunity.
+
+- **Tools:** Python, Pandas, NumPy, Seaborn, Matplotlib (Jupyter Notebook)
+- **Full case study:** [Notion portfolio](https://valuable-holly-5b4.notion.site/3a56df793f6280cfa3b6e4b0518144c8)
+- **Context:** project completed as part of the TripleTen Data Analytics Bootcamp.
+
+---
+
+## Resumen en español
+
+Proyecto del programa de Analista de Datos de TripleTen. Este proyecto simula el trabajo de un analista de datos en ConnectaTel, una empresa de telecomunicaciones con operaciones en México y Colombia, cuyo equipo debe entender cómo los clientes usan realmente los servicios móviles (llamadas y mensajes).
 
 ## Descripción del proyecto
 
